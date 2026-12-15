@@ -18,10 +18,10 @@ mockfeed push --preset aws-medialive-rtmp --destination rtmp://your-endpoint/liv
 
 ## What I work with
 
-**Cloud:** AWS Lambda · Step Functions · EventBridge · SQS/SNS · DynamoDB · MediaLive · MediaConnect · MediaPackage · Terraform
-**Backend:** Python · FastAPI · Django · Flask · PostgreSQL · Celery
-**Video:** FFmpeg · HLS/DASH · SRT/RTMP
-**AI:** Claude Code · Claude Agent SDK · MCP · agentic workflows
+- **Cloud:** AWS Lambda · Step Functions · EventBridge · SQS/SNS · DynamoDB · MediaLive · MediaConnect · MediaPackage · Terraform
+- **Backend:** Python · FastAPI · Django · Flask · PostgreSQL · Celery
+- **Video:** FFmpeg · HLS/DASH · SRT/RTMP
+- **AI:** Claude Code · Claude Agent SDK · MCP · agentic workflows
 
 ## A note on activity
 
